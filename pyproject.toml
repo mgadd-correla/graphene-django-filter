@@ -21,12 +21,14 @@ Django = ">=3.2,<6"
 graphene = ">=2.1.9,<4"
 graphene-django = "^3.0.0"
 django-filter = ">=21.1"
-psycopg2-binary = ">=2.9.3,!=2.9.6"
 stringcase = "^1.2.0"
 anytree = "^2.8.0"
 wrapt = "^1.14.0"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev]
+optional = true
+
+[tool.poetry.group.dev.dependencies]
 flake8 = "^4.0.1"
 flake8-import-order = "^0.18.1"
 flake8-docstrings = "^1.6.0"
